@@ -1,16 +1,27 @@
-# This is a sample Python script.
+# This is input function snd display input name
+print("Hello" + input("what is your name?"))
 
-# Press Shift+F10 to execute it or replace it with your code.
+# my challenge here was knowing where to put inverted commas
 # Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
 
-name = "Tracy"
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
-
-
-# Press the green button in the gutter to run the script.
-if __name__ == '__main__':
-    print_hi('PyCharm')
-
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/
+#creating a variable for two digit numbers
+two_digit_number = input("enter two digit number")
+print(two_digit_number)
+print(type(two_digit_number))
+print(2**2)
+#BMI calculation
+height = (input( "Enter height in m: "))
+weight =  (input( "Enter weight in kg: "))
+print(height)
+print(weight)
+bmi = int (weight) / float(height)**2
+print_bmi_int = int(bmi)
+print(print_bmi_int)
+number = (input("enter a number"))
+integer_number = int(number)
+print(integer_number)
+if integer_number % 2 == 0:
+    print(" this number is even")
+else :
+    print(" this number is odd")
+print("smart student")
